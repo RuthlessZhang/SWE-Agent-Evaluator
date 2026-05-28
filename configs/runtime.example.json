@@ -1,0 +1,8 @@
+{
+  "output_root": "outputs",
+  "keep_workspace": true,
+  "default_timeout_sec": 1800,
+  "command_timeout_sec": 600,
+  "max_parallel_runs": 1
+}
+

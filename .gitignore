@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.aider*
+outputs/
+demo_repos/
+external_repos/
+tasks/demo_tasks.json
+tasks/manual_*.json
+tasks/local_*.json
+.env
+项目实现记录.md

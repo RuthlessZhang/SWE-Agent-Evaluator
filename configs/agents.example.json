@@ -1,0 +1,84 @@
+{
+  "agents": [
+    {
+      "name": "dummy",
+      "type": "dummy",
+      "command": [],
+      "timeout_sec": 60
+    },
+    {
+      "name": "openhands_default",
+      "type": "openhands",
+      "command": [
+        "openhands",
+        "--headless",
+        "--json",
+        "--always-approve",
+        "--exit-without-confirmation",
+        "--task",
+        "{instruction}"
+      ],
+      "timeout_sec": 1800
+    },
+    {
+      "name": "openhands_deepseek_v4_pro",
+      "type": "openhands",
+      "command": [
+        "openhands",
+        "--headless",
+        "--json",
+        "--always-approve",
+        "--exit-without-confirmation",
+        "--override-with-envs",
+        "--task",
+        "{instruction}"
+      ],
+      "timeout_sec": 1800
+    },
+    {
+      "name": "aider_default",
+      "type": "aider",
+      "command": [
+        "aider",
+        "--yes-always",
+        "--no-gitignore",
+        "--no-auto-commits",
+        "--no-dirty-commits",
+        "--no-analytics",
+        "--no-check-update",
+        "--no-pretty",
+        "--no-stream",
+        "--test-cmd",
+        "{test_command}",
+        "--auto-test",
+        "--message",
+        "{instruction}"
+      ],
+      "timeout_sec": 1800
+    },
+    {
+      "name": "aider_deepseek_v4_pro",
+      "type": "aider",
+      "command": [
+        "aider",
+        "--model",
+        "deepseek/deepseek-v4-pro",
+        "--no-show-model-warnings",
+        "--yes-always",
+        "--no-gitignore",
+        "--no-auto-commits",
+        "--no-dirty-commits",
+        "--no-analytics",
+        "--no-check-update",
+        "--no-pretty",
+        "--no-stream",
+        "--test-cmd",
+        "{test_command}",
+        "--auto-test",
+        "--message",
+        "{instruction}"
+      ],
+      "timeout_sec": 1800
+    }
+  ]
+}
